@@ -64,15 +64,6 @@ describe('trixOutput', () => {
     expect(result).toBe('word ,1\n')
   })
 
-  test('strips null characters', async () => {
-    const input = Readable.from(['apple\0 id1\n'])
-    const output = new StringWritable()
-
-    await pipeline(input, trixOutput, output)
-
-    expect(output.data).toBe('apple id1,1\n')
-  })
-
   test('handles empty input', async () => {
     const result = await transformOutput([])
     expect(result).toBe('')

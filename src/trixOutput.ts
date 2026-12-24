@@ -10,10 +10,7 @@ export async function* trixOutput(source: AsyncIterable<Buffer | string>) {
   let records: string[] = []
   for await (const lines of lineBatches(source)) {
     let batch = ''
-    for (const raw of lines) {
-      // weird: need to strip nulls from string, xref
-      // https://github.com/GMOD/jbrowse-components/pull/2451
-      const line = raw.replaceAll('\0', '')
+    for (const line of lines) {
       const spaceIdx = line.indexOf(' ')
       const word = spaceIdx === -1 ? line : line.slice(0, spaceIdx)
       const record = spaceIdx === -1 ? '' : line.slice(spaceIdx + 1)
