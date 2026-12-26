@@ -1,3 +1,17 @@
+## [3.1.2](https://github.com/GMOD/ixixx-js/compare/v3.1.1...v3.1.2) (2026-12-26)
+
+### Chores
+
+- Drop persisted checkout credentials and the publish job's cache ([36a86d5](https://github.com/GMOD/ixixx-js/commit/36a86d58ffc29edaa7631528a05e4ac3286e1669))
+
+### Documentation
+
+- Npm trust needs --allow-publish and npm 11.15 ([52bb7c3](https://github.com/GMOD/ixixx-js/commit/52bb7c3215f01a18e2afeb2cd2b0f806a28b1772))
+
+### Other Changes
+
+- Strip null characters before sorting, so a word holding one does not leave the ix out of order ([b9f100a](https://github.com/GMOD/ixixx-js/commit/b9f100ac6f3d8716b404d26acacfbc660692df68))
+
 ## [3.1.1](https://github.com/GMOD/ixixx-js/compare/v3.1.0...v3.1.1) (2026-11-15)
 
 ### Bug Fixes
